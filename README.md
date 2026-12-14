@@ -1,4 +1,4 @@
-# miniaccess_dashboard
+# IIS-Pulse_dashboard
 
 A lightweight Flask web dashboard (`miniaccess_allsites.py`) for summarizing and viewing site/service access metrics from log data, with optional friendly site-name mapping via `sitemap.json` or `site_map.json`.
 
