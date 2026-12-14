@@ -1,4 +1,4 @@
-# IIS-Pulse_dashboard
+# IIS-Pulse_Dashboard
 
 <img width="1344" height="756" alt="demopulse" src="https://github.com/user-attachments/assets/bd399555-a6e3-4c1b-916f-dab4e31792a4" />
 
